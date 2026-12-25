@@ -2,7 +2,7 @@
 
 When you perform a search using, . This module replaces Omeka S' built-in search engine by the [Loupe search engine](https://loupe-php.github.io/loupe), an "*SQLite-based, PHP-only full-text search engine built for applications that need better than LIKE %...% without the operational weight of running a separate search service*".
 
-Current version: v0.4.2
+Current version: v0.1.2
 
 This module is still under active development. It is recommended to wait for the v1.0 release before using it on a production environment.
 
