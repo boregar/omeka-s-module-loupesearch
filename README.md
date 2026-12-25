@@ -15,13 +15,13 @@ See general end user documentation for [Installing a module](http://omeka.org/s/
 Once installed and activated, click the **Configure** button to set the following settings:
 - **Allowed APIs**: only requests sent through these APIs will be processed. Leave unchecked to disable the processing.
   - **REST API**: the module will process the requests sent to the `/api/items/` endpoint.
-  - **PHP API**: the module will process the queries submitted with the default search form
+  - **PHP API**: the module will process the queries submitted with the default search form.
 
-*(more implementations to come…)*.
+*(more to come…)*
 
 ## Usage
 
-Each time an search is performed through an allowed API, the module reroutes the search query to the Loupe search engine and injects the results back into Omeka S' normal workflow.
+Each time a search request is sent to an allowed API, the module reroutes the search query to the Loupe search engine and injects the results back into Omeka S' normal workflow.
 
 *(more to come…)*
 
