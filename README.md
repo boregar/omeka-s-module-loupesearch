@@ -1,4 +1,4 @@
-# APINest
+# Loupe Search
 
 This module reroutes search queries submitted to Omeka S' built-in search engine to an instance of the [Loupe search engine](https://loupe-php.github.io/loupe), an "*SQLite-based, PHP-only full-text search engine built for applications that need better than LIKE %...% without the operational weight of running a separate search service*".
 
